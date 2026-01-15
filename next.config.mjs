@@ -76,8 +76,6 @@ const nextConfig = {
   compress: true,
   reactStrictMode: true,
 
-  // 4. Настройки для production
-  swcMinify: true,
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production'
   },

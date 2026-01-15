@@ -17,10 +17,10 @@ const Header = () => {
           <div className="header__nav-top flex items-center gap-3">
             <Link
               className="text-accent_color flex items-center gap-1 text-[14px]"
-              href={"tel:79994316266"}
+              href={"tel:79773626011"}
             >
               <Phone size={18} color="#968c76" />
-              +7 (999) 431-62-66
+              +7 (977) 362-60-11
             </Link>
             <Link
               className="text-accent_color flex items-center gap-1 text-[14px]"

@@ -51,7 +51,7 @@ function Footer() {
 									Контакты
 								</Link>
 							</div>
-							<p>© 2024 VIRLAB. Все права защищены.</p>
+							<p>© 2026 VIRLAB. Все права защищены.</p>
 						</div>
 						<div className='nav-container'>
 							<div className='nav-block'>
@@ -135,8 +135,8 @@ function Footer() {
 							</div>
 							<div className='mail-tel'>
 								<a href='mailto:pavel-sakne@yandex.ru'>pavel-sakne@yandex.ru</a>
-								<a href='tel:79994316266'><span style={{color:"white"}}>По вопросам:</span> +7 (999) 431-62-66</a>
-								<a href='tel:79505940280'><span style={{color:"white"}}>3д Печать:</span> +7 (950) 594-02-80</a>
+								<a href='tel:79773626011'><span style={{color:"white"}}>По вопросам:</span> +7 (977) 362-60-11</a>
+								<a href='tel:79283260853'><span style={{color:"white"}}>3д Печать:</span> +7 (928) 326-08-53</a>
 							</div>
 						</div>
 					</div>
@@ -270,8 +270,8 @@ function Footer() {
 								<a className='nav-connection' href='mail:pavel-sakne@yandex.ru'>
 									pavel-sakne@yandex.ru
 								</a>
-								<a className='nav-connection' href='tel:79994316266'><span style={{color:"white"}}>По вопросам: </span> +7 (999) 431-62-66</a>
-								<a className='nav-connection' href='tel:79505940280'><span style={{color:"white"}}>3д Печать:</span> +7 (950) 594-02-80</a>
+								<a className='nav-connection' href='tel:79773626011'><span style={{color:"white"}}>По вопросам: </span> +7 (977) 362-60-11</a>
+								<a className='nav-connection' href='tel:79283260853'><span style={{color:"white"}}>3д Печать:</span> +7 (928) 326-08-53</a>
 								
 							</div>
 						</div>

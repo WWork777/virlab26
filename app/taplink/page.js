@@ -1,7 +1,7 @@
 export const metadata = {
-	metadataBase: new URL('https://virlab42.ru'),
+	metadataBase: new URL('https://virlab26.ru'),
 
-	title: 'Создание Taplink-страниц и мини-сайтов под ключ Москва Кемерово — VIRLAB',
+	title: 'Создание Taplink-страниц и мини-сайтов под ключ Москва Невинномысск — VIRLAB',
 	description: 'Закажите создание стильной Taplink-страницы для бизнеса в VIRLAB. Адаптивный дизайн, функциональность и интеграции для Instagram и мессенджеров.',
 	keywords:
 		'создание Taplink, заказать Taplink страницу, Taplink для Instagram, мини-сайт для бизнеса, лендинг в Taplink, Taplink приложение на заказ',
@@ -10,7 +10,7 @@ export const metadata = {
 	},
 	openGraph: {
 		url: '/taplink',
-		title: 'Создание Taplink-страниц и мини-сайтов под ключ Москва Кемерово — VIRLAB',
+		title: 'Создание Taplink-страниц и мини-сайтов под ключ Москва Невинномысск — VIRLAB',
 		description:
 			'Закажите создание стильной Taplink-страницы для бизнеса в VIRLAB. Адаптивный дизайн, функциональность и интеграции для Instagram и мессенджеров.',
 		images: {

@@ -40,10 +40,10 @@ export function Burger() {
             <SheetClose asChild>
               <a
                 className="text-accent_color flex items-center gap-2  text-[12px] sm:text-[14px]"
-                href="tel:79994316266"
+                href="tel:79773626011"
               >
                 <Phone size={25} color="#968c76" strokeWidth={1.5} />
-                +7 (999) 431-62-66
+                +7 (977) 362-60-11
               </a>
             </SheetClose>
             <SheetClose asChild>

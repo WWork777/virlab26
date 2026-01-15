@@ -1,6 +1,6 @@
 export const metadata = {
-	metadataBase: new URL('https://virlab42.ru'),
-	title: 'Создание сайтов под ключ Москва Кемерово — IT-компания VIRLAB',
+	metadataBase: new URL('https://virlab26.ru'),
+	title: 'Создание сайтов под ключ Москва Невинномысск — IT-компания VIRLAB',
 	description:
 		'Разработка сайтов любой сложности — лендинги, корпоративные сайты, интернет-магазины. VIRLAB — полное сопровождение и продвижение.',
 	keywords:
@@ -10,7 +10,7 @@ export const metadata = {
 	},
 	openGraph: {
 		url: '/development',
-		title: 'Создание сайтов под ключ Москва Кемерово — IT-компания VIRLAB',
+		title: 'Создание сайтов под ключ Москва Невинномысск — IT-компания VIRLAB',
 		description:
 			'Разработка сайтов любой сложности — лендинги, корпоративные сайты, интернет-магазины. VIRLAB — полное сопровождение и продвижение.',
 		images: {

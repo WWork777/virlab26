@@ -118,9 +118,9 @@ function MainForm() {
 						<h1>Ответим на все ваши <br /> вопросы по телефону:</h1>
 					</div>
 					<div className='mainform-img-text'>
-						<a href='tel:79994316266'>+7 (999) 431-62-66</a>
+						<a href='tel:79773626011'>+7 (977) 362-60-11</a>
 						<h1>Отдел 3D-печати:</h1>
-						<a href='tel:79994316266'>+7 (999) 431-62-66</a>
+						<a href='tel:79773626011'>+7 (977) 362-60-11</a>
 						<h1>Электронная почта:</h1>
 						<a href='mailto:pavel-sakne@yandex.ru'>pavel-sakne@yandex.ru</a>
 						<div className='socials'>

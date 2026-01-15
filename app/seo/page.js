@@ -1,5 +1,5 @@
 export const metadata = {
-	metadataBase: new URL('https://virlab42.ru'),
+	metadataBase: new URL('https://virlab26.ru'),
 	title: 'VIRLAB | Продвижение',
 	description: 'Телеграм-боты VIRLAB',
 	alternates: {

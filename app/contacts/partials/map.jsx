@@ -6,11 +6,11 @@ const Maps = () => {
 		<YMaps>
 			<div className='map-container'>
 				<Map 
-					defaultState={{ center: [55.356677, 86.074873], zoom: 17 }}
+					defaultState={{ center: [44.620755, 41.983250], zoom: 17 }}
 					options={{ scrollZoom: false }}
 				>
 					<Placemark 
-						geometry={[55.356677, 86.074873]} 
+						geometry={[44.620755, 41.983250]} 
 						options={{ 
 							preset: 'islands#redDotIcon', // использует красный маркер
 						}} 
