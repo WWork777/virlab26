@@ -147,6 +147,12 @@ footer {
       height: auto;
     }
   }
+  .nav-connection:nth-child(4) {
+    svg {
+      width: 35px;
+      height: auto;
+    }
+  }
   ul {
     list-style: none;
     padding-left: 0px;

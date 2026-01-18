@@ -2,7 +2,7 @@ const BurgerSocials = () => {
 	return (
 		<ul className='flex gap-3 justify-start'>
 			<li>
-				<a href='https://t.me/Pavelvrl'>
+				<a href='https://t.me/watermaroon'>
 					<svg
 						className='tg'
 						width='25px'
@@ -36,7 +36,7 @@ const BurgerSocials = () => {
 				</a>
 			</li>
 			<li>
-				<a href='https://wa.me/79994316266'>
+				<a href='https://wa.me/79283260853'>
 				<svg 
 					className="whatsapp"
 					fill="#968c76" 
@@ -49,7 +49,7 @@ const BurgerSocials = () => {
 				</a>
 			</li>
 			<li>
-				<a href='https://vk.com/virlab'>
+				<a href='https://vk.ru/idcherry_26'>
 					<svg
 						className='vk'
 						width='25'

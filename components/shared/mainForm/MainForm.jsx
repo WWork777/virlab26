@@ -125,7 +125,7 @@ function MainForm() {
 						<a href='mailto:pavel-sakne@yandex.ru'>pavel-sakne@yandex.ru</a>
 						<div className='socials'>
 							<Link
-								href='https://t.me/Pavelvrl'
+								href='https://t.me/watermaroon'
 								onClick={() => window.scrollTo(0, 0)}
 								className='nav-connection'
 							>
@@ -161,7 +161,7 @@ function MainForm() {
 								</svg>
 							</Link>
 							<Link
-								href='https://wa.me/79994316266'
+								href='https://wa.me/79283260853'
 								onClick={() => window.scrollTo(0, 0)}
 								className='nav-connection'
 							>
@@ -175,7 +175,7 @@ function MainForm() {
 								</svg>
 							</Link>
 							<Link
-								href='https://vk.com/virlab'
+								href='https://vk.ru/idcherry_26'
 								onClick={() => window.scrollTo(0, 0)}
 								className='nav-connection'
 							>

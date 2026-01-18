@@ -56,7 +56,7 @@ function Footer() {
 						<div className='nav-container'>
 							<div className='nav-block'>
 								<Link
-									href='https://t.me/Pavelvrl'
+									href='https://t.me/watermaroon'
 									onClick={() => window.scrollTo(0, 0)}
 									className='nav-connection'
 								>
@@ -91,7 +91,7 @@ function Footer() {
 									</svg>
 								</Link>
 								<Link
-									href='https://wa.me/79994316266'
+									href='https://wa.me/79283260853'
 									onClick={() => window.scrollTo(0, 0)}
 									className='nav-connection'
 								>
@@ -110,8 +110,9 @@ function Footer() {
 										></path>
 									</svg>
 								</Link>
+								
 								<Link
-									href='https://vk.com/virlab'
+									href='https://vk.ru/idcherry_26'
 									onClick={() => window.scrollTo(0, 0)}
 									className='nav-connection'
 								>
@@ -132,9 +133,18 @@ function Footer() {
 										/>
 									</svg>
 								</Link>
+								<Link
+									href='https://max.ru/u/f9LHodD0cOLhHY02gomezsqFU-LD38tgefeagTBKLE8LYyuHO6BQH-_kkp0'
+									onClick={() => window.scrollTo(0, 0)}
+									className='nav-connection'
+								>
+									<svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M21.4512 41.8802C17.3294 41.8802 15.414 41.2759 12.0845 38.8586C9.9785 41.5779 3.30945 43.7033 3.01861 40.0672C3.01861 37.3377 2.41689 35.0312 1.73495 32.5131C0.922636 29.4109 0 25.956 0 20.9501C0 8.99447 9.76788 0 21.3409 0C32.924 0 41.9999 9.43766 41.9999 21.0609C42.0387 32.5045 32.8453 41.8191 21.4512 41.8802ZM21.6218 10.3341C15.9856 10.042 11.5931 13.9601 10.6202 20.104C9.81804 25.1906 11.242 31.3849 12.4556 31.7072C13.0372 31.8483 14.5014 30.6597 15.414 29.7432C16.923 30.7902 18.6804 31.419 20.5086 31.5662C26.3486 31.8485 31.3385 27.3832 31.7305 21.5243C31.9589 15.6531 27.4624 10.6801 21.6218 10.3442V10.3341Z" fill="currentColor"/>
+									</svg>
+								</Link>
 							</div>
 							<div className='mail-tel'>
-								<a href='mailto:pavel-sakne@yandex.ru'>pavel-sakne@yandex.ru</a>
+								{/* <a href='mailto:pavel-sakne@yandex.ru'>pavel-sakne@yandex.ru</a> */}
 								<a href='tel:79773626011'><span style={{color:"white"}}>По вопросам:</span> +7 (977) 362-60-11</a>
 								<a href='tel:79283260853'><span style={{color:"white"}}>3д Печать:</span> +7 (928) 326-08-53</a>
 							</div>
@@ -196,7 +206,7 @@ function Footer() {
 							<div className='nav-block nav-block-connection'>
 								<div className='flex gap-3'>
 									<Link
-										href='https://t.me/Pavelvrl'
+										href='https://t.me/watermaroon'
 										onClick={() => window.scrollTo(0, 0)}
 										className='nav-connection'
 									>
@@ -231,7 +241,7 @@ function Footer() {
 										</svg>
 									</Link>
 									<Link
-										href='https://wa.me/79994316266'
+										href='https://wa.me/79283260853'
 										onClick={() => window.scrollTo(0, 0)}
 										className='nav-connection'
 									>
@@ -245,7 +255,7 @@ function Footer() {
 										</svg>
 									</Link>
 									<Link
-										href='https://vk.com/virlab'
+										href='https://vk.ru/idcherry_26'
 										onClick={() => window.scrollTo(0, 0)}
 										className='nav-connection'
 									>
@@ -266,6 +276,7 @@ function Footer() {
 											/>
 										</svg>
 									</Link>
+									
 								</div>
 								<a className='nav-connection' href='mail:pavel-sakne@yandex.ru'>
 									pavel-sakne@yandex.ru

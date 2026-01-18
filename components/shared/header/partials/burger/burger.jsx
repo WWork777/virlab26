@@ -46,7 +46,7 @@ export function Burger() {
                 +7 (977) 362-60-11
               </a>
             </SheetClose>
-            <SheetClose asChild>
+            {/* <SheetClose asChild>
               <a
                 className="text-accent_color flex items-center gap-2  text-[12px] sm:text-[14px]"
                 href="mailto:pavel-sakne@yandex.ru"
@@ -54,11 +54,11 @@ export function Burger() {
                 <Mail size={25} color="#968c76" strokeWidth={1.5} />
                 pavel-sakne@yandex.ru
               </a>
-            </SheetClose>
+            </SheetClose> */}
             <SheetClose asChild>
               <Link
                 className="text-accent_color flex items-center gap-1 text-[14px]"
-                href={"https://t.me/Pavelvrl"}
+                href={"https://t.me/watermaroon"}
               >
                 <MessageCircle color="#968c76" size={25} />
                 Связаться
